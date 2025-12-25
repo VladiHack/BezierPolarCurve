@@ -1,0 +1,148 @@
+/* =========================
+   RESET + ОСНОВИ
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e6e8ef;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   ЦЕНТРАЛЕН ПАНЕЛ
+========================= */
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* =========================
+   CANVAS
+========================= */
+canvas {
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+}
+
+/* =========================
+   ЗАГЛАВИЯ
+========================= */
+h1 {
+  margin: 0 0 4px 0;
+  font-size: 26px;
+  text-align: center;
+  color: #222;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   CONTROL PANEL
+========================= */
+.controls {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: #f8f9fc;
+  border: 1px solid #d9dbea;
+  border-radius: 6px;
+}
+
+/* Sliders */
+.control {
+  margin-bottom: 10px;
+}
+
+.control label {
+  font-size: 13px;
+  color: #333;
+  display: block;
+  margin-bottom: 2px;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #3b5bfd;
+}
+
+/* =========================
+   CHECKBOX-И
+========================= */
+.controls input[type="checkbox"] {
+  accent-color: #3b5bfd;
+  margin-right: 6px;
+}
+
+.controls label {
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  margin-top: 10px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  background: linear-gradient(135deg, #3b5bfd, #5a75ff);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(59, 91, 253, 0.35);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(59, 91, 253, 0.45);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(59, 91, 253, 0.35);
+}
+
+/* =========================
+   ЛЕГЕНДА
+========================= */
+.legend {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  font-size: 13px;
+  color: #333;
+}
+
+.legend div {
+  margin-bottom: 3px;
+}
+
+details {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+summary:hover {
+  color: #3b5bfd;
+}
