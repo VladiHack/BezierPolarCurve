@@ -127,7 +127,7 @@ export default function App() {
             checked={showGrid}
             onChange={() => setShowGrid(!showGrid)}
           />{" "}
-          Grid
+          Координатна система
         </label>
         <br />
         <label>
